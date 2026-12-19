@@ -1,0 +1,53 @@
+{
+  "test": "forget",
+  "seconds": 17.3,
+  "before": {
+    "pg_episodes": [
+      [
+        "alex",
+        "1"
+      ],
+      [
+        "bob",
+        "1"
+      ]
+    ],
+    "pg_facts": [
+      [
+        "alex",
+        "1"
+      ],
+      [
+        "bob",
+        "1"
+      ]
+    ],
+    "outbox_rows_mentioning_Python": 1,
+    "neo4j_nodes": [
+      "\"alex\", 2",
+      "\"bob\", 2"
+    ]
+  },
+  "deleted": {
+    "episodes": 1,
+    "facts": 1
+  },
+  "after": {
+    "pg_episodes": [
+      [
+        "bob",
+        "1"
+      ]
+    ],
+    "pg_facts": [
+      [
+        "bob",
+        "1"
+      ]
+    ],
+    "outbox_rows_mentioning_Python": 0,
+    "neo4j_nodes": [
+      "\"bob\", 2"
+    ]
+  }
+}

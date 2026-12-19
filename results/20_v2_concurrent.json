@@ -1,0 +1,13 @@
+{
+  "test": "concurrent",
+  "seconds": 26.2,
+  "trials": 20,
+  "attempts": 40,
+  "errors": 0,
+  "error_kinds": [],
+  "facts_stored": 41,
+  "facts_expected": 41,
+  "postgres_current_per_predicate_max": 1,
+  "neo4j_predicates_with_2plus_current": 0,
+  "outbox_pending": 0
+}

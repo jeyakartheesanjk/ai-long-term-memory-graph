@@ -1,0 +1,2576 @@
+{
+  "test": "bench",
+  "seconds": 33.4,
+  "v1_main": {
+    "summary": {
+      "questions": 20,
+      "episode_recall_at_1": 13,
+      "episode_recall_at_5": 20,
+      "current_questions_with_an_outdated_episode": 5,
+      "outdated_episode_ranked_first": 4,
+      "fact_questions": 18,
+      "graph_hit": 16,
+      "graph_facts_returned_avg": 5.3,
+      "graph_precision_avg": 0.188,
+      "graph_returned_zero": 0
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "q": "Which backend language does Alex prefer?",
+        "kind": "current",
+        "ranked": [
+          "e1",
+          "e3",
+          "e2",
+          "b1",
+          "p1"
+        ],
+        "top_sim": 0.684,
+        "r1": false,
+        "r5": true,
+        "stale1": true,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 8,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q2",
+        "q": "What backend language does Alex prefer now?",
+        "kind": "current",
+        "ranked": [
+          "e1",
+          "e3",
+          "e2",
+          "b1",
+          "p1"
+        ],
+        "top_sim": 0.646,
+        "r1": false,
+        "r5": true,
+        "stale1": true,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 8,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q3",
+        "q": "What project is Alex working on now?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "e4",
+          "e1",
+          "m0"
+        ],
+        "top_sim": 0.436,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q4",
+        "q": "What did Alex previously prefer for backend development?",
+        "kind": "history",
+        "ranked": [
+          "e1",
+          "e2",
+          "e3",
+          "b1",
+          "p1"
+        ],
+        "top_sim": 0.577,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Python"
+          ]
+        ],
+        "facts_returned": 7,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "q5",
+        "q": "Which frontend framework does the Travel Planner use?",
+        "kind": "current",
+        "ranked": [
+          "e3",
+          "e2",
+          "e4",
+          "e1",
+          "p1"
+        ],
+        "top_sim": 0.706,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ]
+        ],
+        "facts_returned": 4,
+        "facts": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q6",
+        "q": "Where does Alex deploy services?",
+        "kind": "current",
+        "ranked": [
+          "e3",
+          "b2",
+          "e2",
+          "e4",
+          "b1"
+        ],
+        "top_sim": 0.582,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q7",
+        "q": "Has Alex decided to use Rust?",
+        "kind": "other",
+        "ranked": [
+          "e4",
+          "e1",
+          "e3",
+          "e2",
+          "b1"
+        ],
+        "top_sim": 0.598,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 6,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "fact_hit": null
+      },
+      {
+        "id": "q8",
+        "q": "Which database does Priya prefer for analytics?",
+        "kind": "current",
+        "ranked": [
+          "p1",
+          "p2",
+          "p3",
+          "e1",
+          "m0"
+        ],
+        "top_sim": 0.779,
+        "r1": false,
+        "r5": true,
+        "stale1": true,
+        "fact_expected": [
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ]
+        ],
+        "facts_returned": 6,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q9",
+        "q": "Why did Priya move away from PostgreSQL?",
+        "kind": "other",
+        "ranked": [
+          "p1",
+          "p2",
+          "p3",
+          "b1",
+          "m2"
+        ],
+        "top_sim": 0.625,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": null
+      },
+      {
+        "id": "q10",
+        "q": "What food is Priya allergic to?",
+        "kind": "current",
+        "ranked": [
+          "p3",
+          "p1",
+          "p2",
+          "m2",
+          "m1"
+        ],
+        "top_sim": 0.705,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q11",
+        "q": "Which team does Priya lead?",
+        "kind": "current",
+        "ranked": [
+          "p3",
+          "p1",
+          "p2",
+          "m0",
+          "m2"
+        ],
+        "top_sim": 0.46,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q12",
+        "q": "Which language does Bob use for backend services?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "e1",
+          "b2",
+          "e3",
+          "m3"
+        ],
+        "top_sim": 0.631,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "facts_returned": 10,
+        "facts": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q13",
+        "q": "What is Bob building?",
+        "kind": "current",
+        "ranked": [
+          "b2",
+          "b1",
+          "e2",
+          "e3",
+          "m0"
+        ],
+        "top_sim": 0.337,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q14",
+        "q": "Where does Bob's game server run?",
+        "kind": "current",
+        "ranked": [
+          "b2",
+          "b1",
+          "p1",
+          "e3",
+          "p2"
+        ],
+        "top_sim": 0.711,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ]
+        ],
+        "facts_returned": 4,
+        "facts": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q15",
+        "q": "Which human language is Mei learning?",
+        "kind": "current",
+        "ranked": [
+          "m1",
+          "m3",
+          "m0",
+          "m2",
+          "e1"
+        ],
+        "top_sim": 0.541,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q16",
+        "q": "Which code editor does Mei use now?",
+        "kind": "current",
+        "ranked": [
+          "m0",
+          "m2",
+          "m3",
+          "m1",
+          "p1"
+        ],
+        "top_sim": 0.793,
+        "r1": false,
+        "r5": true,
+        "stale1": true,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q17",
+        "q": "What did Mei use as her editor before?",
+        "kind": "history",
+        "ranked": [
+          "m0",
+          "m2",
+          "m1",
+          "m3",
+          "p1"
+        ],
+        "top_sim": 0.698,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "VS Code"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "q18",
+        "q": "What language does Mei like for scripting?",
+        "kind": "current",
+        "ranked": [
+          "m3",
+          "m1",
+          "m0",
+          "m2",
+          "e1"
+        ],
+        "top_sim": 0.832,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q19",
+        "q": "Who prefers Java?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "m3",
+          "e1",
+          "p1",
+          "m0"
+        ],
+        "top_sim": 0.634,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "facts_returned": 4,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q20",
+        "q": "Which cloud region hosts Bob's servers?",
+        "kind": "current",
+        "ranked": [
+          "b2",
+          "b1",
+          "p1",
+          "e3",
+          "p3"
+        ],
+        "top_sim": 0.655,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "facts_returned": 4,
+        "facts": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      }
+    ]
+  },
+  "v1_holdout": {
+    "summary": {
+      "questions": 10,
+      "episode_recall_at_1": 8,
+      "episode_recall_at_5": 9,
+      "current_questions_with_an_outdated_episode": 2,
+      "outdated_episode_ranked_first": 1,
+      "fact_questions": 9,
+      "graph_hit": 7,
+      "graph_facts_returned_avg": 4.2,
+      "graph_precision_avg": 0.209,
+      "graph_returned_zero": 0
+    },
+    "rows": [
+      {
+        "id": "h1",
+        "q": "Tell me which programming language Alex picks for server code these days.",
+        "kind": "current",
+        "ranked": [
+          "e1",
+          "b1",
+          "m3",
+          "e3",
+          "p1"
+        ],
+        "top_sim": 0.621,
+        "r1": false,
+        "r5": false,
+        "stale1": true,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 8,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ],
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h2",
+        "q": "Is Alex still building the personal finance app?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e1",
+          "e3",
+          "e4",
+          "p1"
+        ],
+        "top_sim": 0.623,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "facts_returned": 5,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h3",
+        "q": "Where is Bob's game server hosted?",
+        "kind": "current",
+        "ranked": [
+          "b2",
+          "b1",
+          "e3",
+          "p1",
+          "p2"
+        ],
+        "top_sim": 0.711,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "facts_returned": 4,
+        "facts": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ],
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h4",
+        "q": "What should we avoid ordering for team lunch with Priya?",
+        "kind": "current",
+        "ranked": [
+          "p3",
+          "p1",
+          "p2",
+          "b1",
+          "m1"
+        ],
+        "top_sim": 0.766,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h5",
+        "q": "What was Priya's database of choice originally?",
+        "kind": "history",
+        "ranked": [
+          "p1",
+          "p3",
+          "p2",
+          "b1",
+          "m2"
+        ],
+        "top_sim": 0.523,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "prefers_database",
+            "PostgreSQL"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "h6",
+        "q": "Which editor did Mei start with?",
+        "kind": "history",
+        "ranked": [
+          "m2",
+          "m0",
+          "m1",
+          "m3",
+          "p1"
+        ],
+        "top_sim": 0.678,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "VS Code"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "h7",
+        "q": "What is Mei practicing every morning?",
+        "kind": "current",
+        "ranked": [
+          "m1",
+          "m0",
+          "m2",
+          "m3",
+          "p3"
+        ],
+        "top_sim": 0.658,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ],
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h8",
+        "q": "Which hosting platform does Alex use for deployments?",
+        "kind": "current",
+        "ranked": [
+          "e3",
+          "e1",
+          "b2",
+          "b1",
+          "e2"
+        ],
+        "top_sim": 0.554,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "facts_returned": 7,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ],
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h9",
+        "q": "Is Rust confirmed for the route optimizer?",
+        "kind": "other",
+        "ranked": [
+          "e4",
+          "e3",
+          "e2",
+          "e1",
+          "b2"
+        ],
+        "top_sim": 0.786,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 0,
+        "facts": [],
+        "fact_hit": null
+      },
+      {
+        "id": "h10",
+        "q": "Who leads the data platform team?",
+        "kind": "current",
+        "ranked": [
+          "p1",
+          "b1",
+          "e1",
+          "m0",
+          "e3"
+        ],
+        "top_sim": 0.567,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      }
+    ]
+  },
+  "v2_main": {
+    "summary": {
+      "questions": 20,
+      "episode_recall_at_1": 17,
+      "episode_recall_at_5": 20,
+      "current_questions_with_an_outdated_episode": 5,
+      "outdated_episode_ranked_first": 0,
+      "fact_questions": 18,
+      "graph_hit": 16,
+      "graph_facts_returned_avg": 1.2,
+      "graph_precision_avg": 0.806,
+      "graph_returned_zero": 0
+    },
+    "rows": [
+      {
+        "id": "q1",
+        "q": "Which backend language does Alex prefer?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "b1",
+          "p1",
+          "m3"
+        ],
+        "top_sim": 0.41,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q2",
+        "q": "What backend language does Alex prefer now?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "b1",
+          "p1",
+          "e4"
+        ],
+        "top_sim": 0.403,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q3",
+        "q": "What project is Alex working on now?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "e4",
+          "m0",
+          "p1"
+        ],
+        "top_sim": 0.436,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q4",
+        "q": "What did Alex previously prefer for backend development?",
+        "kind": "history",
+        "ranked": [
+          "e1",
+          "e2",
+          "e3",
+          "b1",
+          "p1"
+        ],
+        "top_sim": 0.577,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Python"
+          ]
+        ],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Python"
+          ],
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q5",
+        "q": "Which frontend framework does the Travel Planner use?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "e4",
+          "p1",
+          "b1"
+        ],
+        "top_sim": 0.508,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "q6",
+        "q": "Where does Alex deploy services?",
+        "kind": "current",
+        "ranked": [
+          "e3",
+          "b2",
+          "e2",
+          "e4",
+          "b1"
+        ],
+        "top_sim": 0.582,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q7",
+        "q": "Has Alex decided to use Rust?",
+        "kind": "other",
+        "ranked": [
+          "e2",
+          "e4",
+          "e3",
+          "b1",
+          "p1"
+        ],
+        "top_sim": 0.257,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ],
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "fact_hit": null
+      },
+      {
+        "id": "q8",
+        "q": "Which database does Priya prefer for analytics?",
+        "kind": "current",
+        "ranked": [
+          "p2",
+          "p3",
+          "e1",
+          "m0",
+          "m2"
+        ],
+        "top_sim": 0.458,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q9",
+        "q": "Why did Priya move away from PostgreSQL?",
+        "kind": "other",
+        "ranked": [
+          "p2",
+          "p3",
+          "b1",
+          "m2",
+          "b2"
+        ],
+        "top_sim": 0.522,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Priya",
+            "prefers_database",
+            "ClickHouse"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": null
+      },
+      {
+        "id": "q10",
+        "q": "What food is Priya allergic to?",
+        "kind": "current",
+        "ranked": [
+          "p3",
+          "p1",
+          "p2",
+          "m2",
+          "m1"
+        ],
+        "top_sim": 0.705,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q11",
+        "q": "Which team does Priya lead?",
+        "kind": "current",
+        "ranked": [
+          "p1",
+          "p3",
+          "p2",
+          "m0",
+          "m2"
+        ],
+        "top_sim": 0.375,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q12",
+        "q": "Which language does Bob use for backend services?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "e1",
+          "b2",
+          "e3",
+          "m3"
+        ],
+        "top_sim": 0.631,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q13",
+        "q": "What is Bob building?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "b2",
+          "e2",
+          "e3",
+          "m0"
+        ],
+        "top_sim": 0.333,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ],
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q14",
+        "q": "Where does Bob's game server run?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "b2",
+          "p1",
+          "e3",
+          "p2"
+        ],
+        "top_sim": 0.644,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "q15",
+        "q": "Which human language is Mei learning?",
+        "kind": "current",
+        "ranked": [
+          "m1",
+          "m3",
+          "m0",
+          "m2",
+          "e1"
+        ],
+        "top_sim": 0.541,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q16",
+        "q": "Which code editor does Mei use now?",
+        "kind": "current",
+        "ranked": [
+          "m2",
+          "m3",
+          "m1",
+          "p1",
+          "e1"
+        ],
+        "top_sim": 0.757,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q17",
+        "q": "What did Mei use as her editor before?",
+        "kind": "history",
+        "ranked": [
+          "m0",
+          "m2",
+          "m1",
+          "m3",
+          "p1"
+        ],
+        "top_sim": 0.698,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "VS Code"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "uses_editor",
+            "VS Code"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q18",
+        "q": "What language does Mei like for scripting?",
+        "kind": "current",
+        "ranked": [
+          "m3",
+          "m1",
+          "m0",
+          "m2",
+          "e1"
+        ],
+        "top_sim": 0.832,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "prefers_scripting_language",
+            "Python"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q19",
+        "q": "Who prefers Java?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "m3",
+          "e1",
+          "p1",
+          "m0"
+        ],
+        "top_sim": 0.634,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Bob",
+            "prefers_backend_language",
+            "Java"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "q20",
+        "q": "Which cloud region hosts Bob's servers?",
+        "kind": "current",
+        "ranked": [
+          "b2",
+          "b1",
+          "p1",
+          "e3",
+          "p3"
+        ],
+        "top_sim": 0.655,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "fact_hit": true
+      }
+    ]
+  },
+  "v2_holdout": {
+    "summary": {
+      "questions": 10,
+      "episode_recall_at_1": 7,
+      "episode_recall_at_5": 9,
+      "current_questions_with_an_outdated_episode": 2,
+      "outdated_episode_ranked_first": 0,
+      "fact_questions": 9,
+      "graph_hit": 7,
+      "graph_facts_returned_avg": 1.3,
+      "graph_precision_avg": 0.648,
+      "graph_returned_zero": 0
+    },
+    "rows": [
+      {
+        "id": "h1",
+        "q": "Tell me which programming language Alex picks for server code these days.",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "b1",
+          "m3",
+          "e3",
+          "p1"
+        ],
+        "top_sim": 0.266,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h2",
+        "q": "Is Alex still building the personal finance app?",
+        "kind": "current",
+        "ranked": [
+          "e2",
+          "e3",
+          "e4",
+          "p1",
+          "b1"
+        ],
+        "top_sim": 0.623,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "facts_returned": 3,
+        "facts": [
+          [
+            "Alex",
+            "prefers_backend_language",
+            "Go"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ],
+          [
+            "Alex",
+            "uses_frontend_framework",
+            "React"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h3",
+        "q": "Where is Bob's game server hosted?",
+        "kind": "current",
+        "ranked": [
+          "b1",
+          "b2",
+          "e3",
+          "p1",
+          "p2"
+        ],
+        "top_sim": 0.62,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Bob",
+            "deploys_on",
+            "Kubernetes"
+          ],
+          [
+            "Bob",
+            "region",
+            "Frankfurt"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Bob",
+            "building_project",
+            "Multiplayer Game Server"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "h4",
+        "q": "What should we avoid ordering for team lunch with Priya?",
+        "kind": "current",
+        "ranked": [
+          "p3",
+          "p1",
+          "p2",
+          "b1",
+          "m1"
+        ],
+        "top_sim": 0.766,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ]
+        ],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Priya",
+            "allergic_to",
+            "Peanuts"
+          ],
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h5",
+        "q": "What was Priya's database of choice originally?",
+        "kind": "history",
+        "ranked": [
+          "p1",
+          "p3",
+          "p2",
+          "b1",
+          "m2"
+        ],
+        "top_sim": 0.523,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "prefers_database",
+            "PostgreSQL"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Priya",
+            "prefers_database",
+            "PostgreSQL"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h6",
+        "q": "Which editor did Mei start with?",
+        "kind": "history",
+        "ranked": [
+          "m2",
+          "m1",
+          "m3",
+          "p1",
+          "e1"
+        ],
+        "top_sim": 0.678,
+        "r1": false,
+        "r5": false,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "uses_editor",
+            "VS Code"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "uses_editor",
+            "Neovim"
+          ]
+        ],
+        "fact_hit": false
+      },
+      {
+        "id": "h7",
+        "q": "What is Mei practicing every morning?",
+        "kind": "current",
+        "ranked": [
+          "m1",
+          "m0",
+          "m2",
+          "m3",
+          "p3"
+        ],
+        "top_sim": 0.658,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Mei",
+            "learning_language",
+            "Japanese"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h8",
+        "q": "Which hosting platform does Alex use for deployments?",
+        "kind": "current",
+        "ranked": [
+          "e3",
+          "e1",
+          "b2",
+          "b1",
+          "e2"
+        ],
+        "top_sim": 0.554,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ]
+        ],
+        "fact_hit": true
+      },
+      {
+        "id": "h9",
+        "q": "Is Rust confirmed for the route optimizer?",
+        "kind": "other",
+        "ranked": [
+          "e3",
+          "e4",
+          "e2",
+          "e1",
+          "b2"
+        ],
+        "top_sim": 0.302,
+        "r1": false,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [],
+        "facts_returned": 2,
+        "facts": [
+          [
+            "Alex",
+            "deploys_on",
+            "Fly.io"
+          ],
+          [
+            "Alex",
+            "building_project",
+            "Travel Planner"
+          ]
+        ],
+        "fact_hit": null
+      },
+      {
+        "id": "h10",
+        "q": "Who leads the data platform team?",
+        "kind": "current",
+        "ranked": [
+          "p1",
+          "b1",
+          "e1",
+          "m0",
+          "e3"
+        ],
+        "top_sim": 0.567,
+        "r1": true,
+        "r5": true,
+        "stale1": false,
+        "fact_expected": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "facts_returned": 1,
+        "facts": [
+          [
+            "Priya",
+            "leads_team",
+            "Data Platform"
+          ]
+        ],
+        "fact_hit": true
+      }
+    ]
+  }
+}

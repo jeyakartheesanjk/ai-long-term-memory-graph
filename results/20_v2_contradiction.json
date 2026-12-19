@@ -1,0 +1,24 @@
+{
+  "test": "contradiction",
+  "seconds": 28.0,
+  "v1": {
+    "postgres": [
+      "Alex | prefers_backend_language | Python | f",
+      "Alex | prefers_backend_language | Go | f",
+      "Alex | prefers_backend_language | Rust | t"
+    ],
+    "answer_facts": [
+      "Rust"
+    ]
+  },
+  "v2": {
+    "postgres": [
+      "Alex | prefers_backend_language | Python | historical",
+      "Alex | prefers_backend_language | Go | current",
+      "Alex | prefers_backend_language | Rust | tentative"
+    ],
+    "answer_facts": [
+      "Go [current]"
+    ]
+  }
+}

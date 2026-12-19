@@ -1,0 +1,22 @@
+{
+  "test": "case",
+  "seconds": 17.7,
+  "postgres": [
+    "Alex | prefers_backend_language | Go | f",
+    "alex | prefers_backend_language | Rust | t"
+  ],
+  "neo4j": [
+    "Alex, prefers_backend_language, Go, TRUE",
+    "alex, prefers_backend_language, Rust, TRUE"
+  ],
+  "graph_current_languages": [
+    "Go",
+    "Rust"
+  ],
+  "neo4j_entity_nodes": [
+    "Alex",
+    "Go",
+    "Rust",
+    "alex"
+  ]
+}

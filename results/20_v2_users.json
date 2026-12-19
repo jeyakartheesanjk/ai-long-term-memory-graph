@@ -1,0 +1,23 @@
+{
+  "test": "users",
+  "seconds": 15.9,
+  "asked_by": "bob",
+  "question": "Which backend language do I prefer?",
+  "episodes": [
+    [
+      "bob-day-1",
+      0.421
+    ]
+  ],
+  "graph_facts": [
+    "Bob --prefers_backend_language--> Java"
+  ],
+  "buggy_query_without_where_as_bob": [
+    "bob-day-1"
+  ],
+  "same_query_as_db_superuser": [
+    "alex-day-1",
+    "bob-day-1"
+  ],
+  "bob_writing_a_row_for_alex": "InsufficientPrivilege: new row violates row-level security policy for table \"episodes\""
+}

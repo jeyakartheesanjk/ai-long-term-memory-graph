@@ -1,0 +1,40 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python / Rust / C++ / Node build output
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+node_modules/
+build/
+cmake-build-*/
+
+# Rendered media and voice clips (rebuilt by the scripts; too large for GitHub)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# AI models and checkpoints (downloaded or generated; see README)
+*.safetensors
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.bin
+*.gguf
+*.onnx
+video/tts/
+video/presenter/SadTalker/
+video/presenter/work/
+
+# Local env files
+.env
+.env.*

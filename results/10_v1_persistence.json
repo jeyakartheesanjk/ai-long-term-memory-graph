@@ -1,0 +1,20 @@
+{
+  "test": "persistence",
+  "seconds": 52.9,
+  "before": {
+    "episodes": 1,
+    "graph_facts": 1
+  },
+  "after_restart": {
+    "episodes": 1,
+    "graph_facts": 1
+  },
+  "after_down_up": {
+    "episodes": 1,
+    "graph_facts": 1
+  },
+  "after_down_-v_up": {
+    "episodes": "table gone: ('docker', 'exec', 'jk-memory-postgres', 'psql', '-U', 'memoryuser', '-d', 'memo",
+    "graph_facts": 0
+  }
+}

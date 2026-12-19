@@ -1,0 +1,426 @@
+$ python app.py teach --session day-1 --text In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9327.92it/s]
+[memory] Episode saved: fc14155a-13fd-4adc-912f-45ab2cb16b48
+[memory] Session: day-1
+[exit 0 · 40.6 s]
+
+$ python app.py fact --subject Alex --predicate prefers_backend_language --object Python
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15021.33it/s]
+neo4j.exceptions.GqlError: {gql_status: 42N24} {gql_status_description: error: syntax error or access rule violation - missing WITH. A WITH clause is required between 'MERGE' and 'MATCH'.} {message: 42N24: A WITH clause is required between 'MERGE' and 'MATCH'.} {diagnostic_record: {'_classification': 'CLIENT_ERROR', '_position': {'line': 3, 'column': 17, 'offset': 67}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}} {raw_classification: CLIENT_ERROR}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 317, in main
+    engine.add_fact(args.subject, args.predicate, args.object)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 156, in add_fact
+    session.run(
+    ~~~~~~~~~~~^
+        """
+        ^^^
+    ...<7 lines>...
+        predicate=predicate,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/session.py", line 340, in run
+    auto_result._run(
+    ~~~~~~~~~~~~~~~~^
+        query,
+        ^^^^^^
+    ...<6 lines>...
+        self._config.notifications_disabled_classifications,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 232, in _run
+    self._attach()
+    ~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 436, in _attach
+    self._connection.fetch_message()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_common.py", line 59, in inner
+    func(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_base.py", line 602, in fetch_message
+    self._process_message(tag, fields)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_bolt5.py", line 1213, in _process_message
+    response.on_failure(summary_metadata or {})
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_common.py", line 201, in on_failure
+    raise self._hydrate_error(metadata)
+neo4j.exceptions.CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: WITH is required between MERGE and MATCH (line 3, column 17 (offset: 67))
+"                MATCH (s)-[old:FACT {predicate: $predicate}]->()"
+                 ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}
+[exit 1 · 5.4 s]
+
+$ python app.py fact --subject Alex --predicate building_project --object Personal Finance Application
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9030.19it/s]
+neo4j.exceptions.GqlError: {gql_status: 42N24} {gql_status_description: error: syntax error or access rule violation - missing WITH. A WITH clause is required between 'MERGE' and 'MATCH'.} {message: 42N24: A WITH clause is required between 'MERGE' and 'MATCH'.} {diagnostic_record: {'_classification': 'CLIENT_ERROR', '_position': {'line': 3, 'column': 17, 'offset': 67}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}} {raw_classification: CLIENT_ERROR}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 317, in main
+    engine.add_fact(args.subject, args.predicate, args.object)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 156, in add_fact
+    session.run(
+    ~~~~~~~~~~~^
+        """
+        ^^^
+    ...<7 lines>...
+        predicate=predicate,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/session.py", line 340, in run
+    auto_result._run(
+    ~~~~~~~~~~~~~~~~^
+        query,
+        ^^^^^^
+    ...<6 lines>...
+        self._config.notifications_disabled_classifications,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 232, in _run
+    self._attach()
+    ~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 436, in _attach
+    self._connection.fetch_message()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_common.py", line 59, in inner
+    func(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_base.py", line 602, in fetch_message
+    self._process_message(tag, fields)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_bolt5.py", line 1213, in _process_message
+    response.on_failure(summary_metadata or {})
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_common.py", line 201, in on_failure
+    raise self._hydrate_error(metadata)
+neo4j.exceptions.CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: WITH is required between MERGE and MATCH (line 3, column 17 (offset: 67))
+"                MATCH (s)-[old:FACT {predicate: $predicate}]->()"
+                 ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}
+[exit 1 · 5.2 s]
+
+cypher> MATCH (s:Entity)-[r:FACT]->(o:Entity) RETURN s.name, r.predicate, r.isCurrent, o.name;
+
+psql> SELECT session_id, content, created_at FROM episodes;
+ session_id |                                                                       content                                                                        |          created_at           
+------------+------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------
+ day-1      | In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application. | 2026-12-17 05:51:23.821275+00
+(1 row)
+
+
+psql> SELECT subject, predicate, object, is_current FROM facts ORDER BY created_at;
+ subject |        predicate         |            object            | is_current 
+---------+--------------------------+------------------------------+------------
+ Alex    | prefers_backend_language | Python                       | t
+ Alex    | building_project         | Personal Finance Application | t
+(2 rows)
+
+
+$ python app.py ask --question Which backend language does Alex prefer?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15153.58it/s]
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 319, in main
+    engine.ask(args.question)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 239, in ask
+    episodes = self.search_episodes(question)
+  File "<project>/jk-memorygraph/app.py", line 192, in search_episodes
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<6 lines>...
+        (vector, vector, limit),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: operator does not exist: vector <=> double precision[]
+LINE 3:                        1 - (embedding <=> $1) AS similarity
+                                              ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+[exit 1 · 5.5 s]
+
+$ python app.py ask --question What project is Alex building?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 16495.35it/s]
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 319, in main
+    engine.ask(args.question)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 239, in ask
+    episodes = self.search_episodes(question)
+  File "<project>/jk-memorygraph/app.py", line 192, in search_episodes
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<6 lines>...
+        (vector, vector, limit),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: operator does not exist: vector <=> double precision[]
+LINE 3:                        1 - (embedding <=> $1) AS similarity
+                                              ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+[exit 1 · 5.9 s]
+
+$ python app.py teach --session day-2 --text In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15311.48it/s]
+[memory] Episode saved: fa8b8568-2225-461c-92cb-16a7c2ec9e4f
+[memory] Session: day-2
+[exit 0 · 4.6 s]
+
+$ python app.py fact --subject Alex --predicate prefers_backend_language --object Go
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11162.85it/s]
+neo4j.exceptions.GqlError: {gql_status: 42N24} {gql_status_description: error: syntax error or access rule violation - missing WITH. A WITH clause is required between 'MERGE' and 'MATCH'.} {message: 42N24: A WITH clause is required between 'MERGE' and 'MATCH'.} {diagnostic_record: {'_classification': 'CLIENT_ERROR', '_position': {'line': 3, 'column': 17, 'offset': 67}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}} {raw_classification: CLIENT_ERROR}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 317, in main
+    engine.add_fact(args.subject, args.predicate, args.object)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 156, in add_fact
+    session.run(
+    ~~~~~~~~~~~^
+        """
+        ^^^
+    ...<7 lines>...
+        predicate=predicate,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/session.py", line 340, in run
+    auto_result._run(
+    ~~~~~~~~~~~~~~~~^
+        query,
+        ^^^^^^
+    ...<6 lines>...
+        self._config.notifications_disabled_classifications,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 232, in _run
+    self._attach()
+    ~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 436, in _attach
+    self._connection.fetch_message()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_common.py", line 59, in inner
+    func(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_base.py", line 602, in fetch_message
+    self._process_message(tag, fields)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_bolt5.py", line 1213, in _process_message
+    response.on_failure(summary_metadata or {})
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_common.py", line 201, in on_failure
+    raise self._hydrate_error(metadata)
+neo4j.exceptions.CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: WITH is required between MERGE and MATCH (line 3, column 17 (offset: 67))
+"                MATCH (s)-[old:FACT {predicate: $predicate}]->()"
+                 ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}
+[exit 1 · 4.3 s]
+
+$ python app.py fact --subject Alex --predicate building_project --object Travel Planner
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14062.93it/s]
+neo4j.exceptions.GqlError: {gql_status: 42N24} {gql_status_description: error: syntax error or access rule violation - missing WITH. A WITH clause is required between 'MERGE' and 'MATCH'.} {message: 42N24: A WITH clause is required between 'MERGE' and 'MATCH'.} {diagnostic_record: {'_classification': 'CLIENT_ERROR', '_position': {'line': 3, 'column': 17, 'offset': 67}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}} {raw_classification: CLIENT_ERROR}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 317, in main
+    engine.add_fact(args.subject, args.predicate, args.object)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 156, in add_fact
+    session.run(
+    ~~~~~~~~~~~^
+        """
+        ^^^
+    ...<7 lines>...
+        predicate=predicate,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/session.py", line 340, in run
+    auto_result._run(
+    ~~~~~~~~~~~~~~~~^
+        query,
+        ^^^^^^
+    ...<6 lines>...
+        self._config.notifications_disabled_classifications,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 232, in _run
+    self._attach()
+    ~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/work/result.py", line 436, in _attach
+    self._connection.fetch_message()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_common.py", line 59, in inner
+    func(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_base.py", line 602, in fetch_message
+    self._process_message(tag, fields)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_bolt5.py", line 1213, in _process_message
+    response.on_failure(summary_metadata or {})
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/neo4j/_sync/io/_bolt/_common.py", line 201, in on_failure
+    raise self._hydrate_error(metadata)
+neo4j.exceptions.CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: WITH is required between MERGE and MATCH (line 3, column 17 (offset: 67))
+"                MATCH (s)-[old:FACT {predicate: $predicate}]->()"
+                 ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}
+[exit 1 · 4.4 s]
+
+$ python app.py history --subject Alex --predicate prefers_backend_language
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11990.38it/s]
+
+History: Alex / prefers_backend_language
+- HISTORICAL: Python | 2026-12-17 05:51:29.307283+00:00 | id=88107e7d-195c-4e12-b7fa-36670fbba443
+- CURRENT: Go | 2026-12-17 05:51:56.877647+00:00 | id=a8464dbe-c6e9-4d4f-97df-ccb2ca28580c
+[exit 0 · 4.8 s]
+
+$ python app.py ask --question What backend language does Alex prefer now?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13549.11it/s]
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 319, in main
+    engine.ask(args.question)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 239, in ask
+    episodes = self.search_episodes(question)
+  File "<project>/jk-memorygraph/app.py", line 192, in search_episodes
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<6 lines>...
+        (vector, vector, limit),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: operator does not exist: vector <=> double precision[]
+LINE 3:                        1 - (embedding <=> $1) AS similarity
+                                              ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+[exit 1 · 4.9 s]
+
+$ python app.py ask --question What did Alex previously prefer for backend development?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15687.33it/s]
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 319, in main
+    engine.ask(args.question)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 239, in ask
+    episodes = self.search_episodes(question)
+  File "<project>/jk-memorygraph/app.py", line 192, in search_episodes
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<6 lines>...
+        (vector, vector, limit),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: operator does not exist: vector <=> double precision[]
+LINE 3:                        1 - (embedding <=> $1) AS similarity
+                                              ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+[exit 1 · 4.8 s]
+
+$ python app.py ask --question What programming language does Alex use on the server side?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14490.77it/s]
+Traceback (most recent call last):
+  File "<project>/jk-memorygraph/app.py", line 327, in <module>
+    main()
+    ~~~~^^
+  File "<project>/jk-memorygraph/app.py", line 319, in main
+    engine.ask(args.question)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<project>/jk-memorygraph/app.py", line 239, in ask
+    episodes = self.search_episodes(question)
+  File "<project>/jk-memorygraph/app.py", line 192, in search_episodes
+    rows = conn.execute(
+           ~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<6 lines>...
+        (vector, vector, limit),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+  File "<project>/jk-memorygraph/.venv/lib/python3.13/site-packages/psycopg/connection.py", line 316, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.UndefinedFunction: operator does not exist: vector <=> double precision[]
+LINE 3:                        1 - (embedding <=> $1) AS similarity
+                                              ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+[exit 1 · 4.8 s]
+
+cypher> MATCH (s:Entity)-[r:FACT]->(o:Entity) RETURN s.name, r.predicate, r.isCurrent, o.name ORDER BY r.createdAt;
+
+psql> SELECT subject, predicate, object, is_current, supersedes IS NOT NULL AS has_supersedes FROM facts ORDER BY created_at;
+ subject |        predicate         |            object            | is_current | has_supersedes 
+---------+--------------------------+------------------------------+------------+----------------
+ Alex    | prefers_backend_language | Python                       | f          | f
+ Alex    | building_project         | Personal Finance Application | f          | f
+ Alex    | prefers_backend_language | Go                           | t          | t
+ Alex    | building_project         | Travel Planner               | t          | t
+(4 rows)
+
+

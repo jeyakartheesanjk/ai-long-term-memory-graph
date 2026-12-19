@@ -1,0 +1,8 @@
+{
+  "test": "timing",
+  "seconds": 44.9,
+  "cli_ask_wall_s_median": 4.79,
+  "engine_init_s": 0.24,
+  "first_embed_s": 0.805,
+  "ask_in_process_ms_median": 32.6
+}

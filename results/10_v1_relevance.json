@@ -1,0 +1,32 @@
+{
+  "test": "relevance",
+  "seconds": 0.3,
+  "question": "Which backend language does Alex prefer?",
+  "similarity": [
+    [
+      "Alex prefers Python for backend development.",
+      0.725
+    ],
+    [
+      "Alex does not prefer Python for backend development.",
+      0.664
+    ],
+    [
+      "Alex might switch to Go for backend development someday.",
+      0.638
+    ],
+    [
+      "Bob prefers Java for backend development.",
+      0.468
+    ],
+    [
+      "Alex used to prefer Python, but now uses Go.",
+      0.587
+    ],
+    [
+      "Alex's favourite food is pasta.",
+      0.475
+    ]
+  ],
+  "prefers_vs_does_not_prefer": 0.934
+}

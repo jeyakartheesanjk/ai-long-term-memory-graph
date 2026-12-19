@@ -1,0 +1,35 @@
+{
+  "test": "concurrent",
+  "seconds": 28.2,
+  "trials": 20,
+  "attempts": 40,
+  "errors": 20,
+  "error_kinds": [
+    "UniqueViolation: duplicate key value violates unique constraint \"one_current_fact\""
+  ],
+  "trials_with_an_error": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "postgres_current_per_predicate_max": 1,
+  "neo4j_predicates_with_2plus_current": 0,
+  "neo4j_examples": []
+}

@@ -1,0 +1,19 @@
+date: 2026-12-17
+macOS: 27.3
+chip: Apple M1 Pro
+memory: 16 GB
+python: 3.13.9
+psycopg: 3.3.10
+psycopg-binary: 3.3.10
+pgvector: 0.5.1
+neo4j: 6.4.1
+sentence-transformers: 5.7.0
+torch: 2.15.0
+transformers: 5.27.1
+numpy: 2.5.5
+docker: 29.10.1
+postgres image: pgvector/pgvector:pg16 (16.16)
+pgvector: 1.0.0
+neo4j image: neo4j:5 (5.26.35)
+embedding model: sentence-transformers/all-MiniLM-L6-v2 (local cache, HF_HUB_OFFLINE=1)
+ports: postgres 127.0.0.1:55432 (5432 is used by another PostgreSQL on this Mac), neo4j 127.0.0.1:7474/7687

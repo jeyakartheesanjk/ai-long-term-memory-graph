@@ -1,0 +1,36 @@
+{
+  "test": "dual_write",
+  "seconds": 39.3,
+  "error_when_neo4j_down": null,
+  "outbox_pending_while_down": [
+    [
+      "2",
+      "upsert_fact",
+      "1",
+      "ServiceUnavailable"
+    ]
+  ],
+  "ask_while_down": {
+    "graph_ok": false,
+    "top_episode_count": 0
+  },
+  "applied_after_restart": 1,
+  "postgres_after": [
+    "Alex | prefers_backend_language | Python | historical",
+    "Alex | prefers_backend_language | Go | current"
+  ],
+  "neo4j_after": [
+    "Alex, prefers_backend_language, Python, historical",
+    "Alex, prefers_backend_language, Go, current"
+  ],
+  "replayed_events": 2,
+  "neo4j_after_replay": [
+    "Alex, prefers_backend_language, Python, historical",
+    "Alex, prefers_backend_language, Go, current"
+  ],
+  "replay_changed_graph": false,
+  "ask_graph_facts_after": [
+    "Alex --prefers_backend_language--> Go [current]"
+  ],
+  "consistent": true
+}

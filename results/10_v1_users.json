@@ -1,0 +1,23 @@
+{
+  "test": "users",
+  "seconds": 16.6,
+  "asked_by": "Bob",
+  "question": "Which backend language do I prefer?",
+  "episodes": [
+    [
+      "alex-day-1",
+      0.595,
+      "In our first planning session, Alex said that Python is the preferred "
+    ],
+    [
+      "bob-day-1",
+      0.421,
+      "Bob said he prefers Java for backend services and is building a multip"
+    ]
+  ],
+  "graph_facts": [
+    "Alex --prefers_backend_language--> Python",
+    "Bob --prefers_backend_language--> Java"
+  ],
+  "schema_has_user_column": false
+}

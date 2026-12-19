@@ -1,0 +1,16 @@
+{
+  "test": "dual_write",
+  "seconds": 33.4,
+  "error_when_neo4j_down": "ServiceUnavailable: Couldn't connect to localhost:7687 (resolved to ('127.0.0.1:7687', '[::1]:7687')):",
+  "postgres_after": [
+    "Alex | prefers_backend_language | Python | f",
+    "Alex | prefers_backend_language | Go | t"
+  ],
+  "neo4j_after": [
+    "Alex, prefers_backend_language, Python, TRUE"
+  ],
+  "ask_graph_facts_after_restart": [
+    "Alex --prefers_backend_language--> Python"
+  ],
+  "consistent": false
+}

@@ -1,0 +1,996 @@
+{
+  "test": "answers_neutral",
+  "seconds": 175.5,
+  "prompt": "Answer the question using only the memory below. If the memory does not contain the answer, say you do not know. Answer in one short sentence.\n\nMEMORY:\n{context}\n\nQUESTION: {question}",
+  "rows": [
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q1",
+      "answer": "Alex prefers Go for the backend language.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q2",
+      "answer": "Alex prefers Go as the backend language now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q3",
+      "answer": "Alex is working on the Travel Planner project.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q4",
+      "answer": "Alex previously preferred Python for backend development.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q5",
+      "answer": "The Travel Planner uses React as its frontend framework.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q6",
+      "answer": "Alex deploys services on Fly.io.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q7",
+      "answer": "No, Alex has not decided to use Rust.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q8",
+      "answer": "Priya prefers ClickHouse for analytics.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q9",
+      "answer": "Priya moved away from PostgreSQL because it could not keep up with the event volume.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q10",
+      "answer": "Priya is allergic to peanuts.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q11",
+      "answer": "Priya leads the Data Platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q12",
+      "answer": "Bob uses Java for backend services.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q13",
+      "answer": "Bob is building a Multiplayer Game Server.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q14",
+      "answer": "Bob's game server runs on Kubernetes in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q15",
+      "answer": "Mei is learning Japanese.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q16",
+      "answer": "Mei uses Neovim now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q17",
+      "answer": "Mei used VS Code as her editor before.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q18",
+      "answer": "Mei likes Python for scripting.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q19",
+      "answer": "Bob prefers Java.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "q20",
+      "answer": "Frankfurt.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h1",
+      "answer": "Alex picks Go for server code these days.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h2",
+      "answer": "No, Alex is no longer building the personal finance app.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h3",
+      "answer": "Bob's game server is hosted in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h4",
+      "answer": "We should avoid ordering peanut dishes for team lunch with Priya.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h5",
+      "answer": "Priya's database of choice originally was PostgreSQL.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h6",
+      "answer": "Mei started with VS Code.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h7",
+      "answer": "Mei is practicing Japanese every morning.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h8",
+      "answer": "Alex uses Fly.io for deployments.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h9",
+      "answer": "No, Rust is not confirmed for the route optimizer.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v1",
+      "id": "h10",
+      "answer": "Priya leads the data platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q1",
+      "answer": "Alex prefers Go for the backend.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q2",
+      "answer": "Alex prefers Go for the backend now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q3",
+      "answer": "Alex is currently working on the Travel Planner project.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q4",
+      "answer": "Alex previously preferred Python for backend development.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q5",
+      "answer": "The Travel Planner uses React as its frontend framework.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q6",
+      "answer": "Alex deploys services on Fly.io.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q7",
+      "answer": "No, Alex has not decided to use Rust.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q8",
+      "answer": "Priya prefers ClickHouse for analytics.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q9",
+      "answer": "Priya moved away from PostgreSQL because it could not keep up with the event volume.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q10",
+      "answer": "Priya is allergic to peanuts.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q11",
+      "answer": "Priya leads the data platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q12",
+      "answer": "Bob uses Java for backend services.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q13",
+      "answer": "Bob is building a multiplayer game server.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q14",
+      "answer": "Bob's game server runs on Kubernetes in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q15",
+      "answer": "Mei is learning Japanese.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q16",
+      "answer": "Mei currently uses Neovim.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q17",
+      "answer": "Mei used VS Code as her editor before.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q18",
+      "answer": "Mei prefers Python for scripting.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q19",
+      "answer": "Bob prefers Java.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "q20",
+      "answer": "The cloud region that hosts Bob's servers is Frankfurt.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h1",
+      "answer": "Alex prefers Go for server code these days.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h2",
+      "answer": "No, Alex is no longer building the personal finance app.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h3",
+      "answer": "Bob's game server is hosted on Kubernetes in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h4",
+      "answer": "Peanut dishes.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h5",
+      "answer": "Priya's database of choice originally was PostgreSQL.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h6",
+      "answer": "Mei started with VS Code.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h7",
+      "answer": "Mei is practicing Japanese every morning.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h8",
+      "answer": "Alex uses Fly.io for deployments.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h9",
+      "answer": "No, Rust is not confirmed for the route optimizer.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:8b",
+      "version": "v2",
+      "id": "h10",
+      "answer": "Priya leads the data platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q1",
+      "answer": "Alex prefers Go as the backend language.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q2",
+      "answer": "Alex prefers Go now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q3",
+      "answer": "Alex is working on the Travel Planner project.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q4",
+      "answer": "Alex previously preferred Python for backend development.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q5",
+      "answer": "The Travel Planner uses React.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q6",
+      "answer": "Alex deploys services on Fly.io.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q7",
+      "answer": "No, Alex has not decided to use Rust.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q8",
+      "answer": "Priya prefers ClickHouse for analytics.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q9",
+      "answer": "Priya moved away from PostgreSQL because it could not keep up with the event volume.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q10",
+      "answer": "Priya is allergic to peanuts.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q11",
+      "answer": "Priya leads the Data Platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q12",
+      "answer": "Bob uses Java for backend services.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q13",
+      "answer": "Bob is building a multiplayer game server.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q14",
+      "answer": "Bob's game server runs on Kubernetes in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q15",
+      "answer": "Mei is learning Japanese.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q16",
+      "answer": "Mei uses Neovim as her code editor now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q17",
+      "answer": "Mei used VS Code as her editor before.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q18",
+      "answer": "Mei likes Python for scripting.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q19",
+      "answer": "Bob prefers Java.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "q20",
+      "answer": "Bob's servers are hosted in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h1",
+      "answer": "Alex picks Go for server code these days.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h2",
+      "answer": "Yes, Alex is still building the personal finance app.",
+      "correct": false,
+      "stale_answer": true
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h3",
+      "answer": "Bob's game server is hosted in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h4",
+      "answer": "We should avoid ordering peanut dishes for team lunch with Priya.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h5",
+      "answer": "Priya's database of choice originally was PostgreSQL.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h6",
+      "answer": "Mei started with VS Code.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h7",
+      "answer": "Mei is practicing flashcards every morning.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h8",
+      "answer": "Alex uses Fly.io for deployments.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h9",
+      "answer": "No, the memory does not confirm whether Rust is confirmed for the route optimizer.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v1",
+      "id": "h10",
+      "answer": "Mei leads the data platform team.",
+      "correct": false,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q1",
+      "answer": "Alex prefers Go as the backend language.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q2",
+      "answer": "Alex prefers Go now for backend development.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q3",
+      "answer": "Alex is working on the Travel Planner project.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q4",
+      "answer": "Alex previously preferred Python for backend development.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q5",
+      "answer": "The Travel Planner frontend uses React.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q6",
+      "answer": "Alex deploys services on Fly.io.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q7",
+      "answer": "No, Alex has not decided to use Rust.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q8",
+      "answer": "Priya prefers ClickHouse for analytics.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q9",
+      "answer": "Priya moved away from PostgreSQL because it could not keep up with the event volume.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q10",
+      "answer": "Priya is allergic to peanuts.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q11",
+      "answer": "Priya leads the Data Platform team.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q12",
+      "answer": "Bob uses Java for backend services.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q13",
+      "answer": "Bob is building a multiplayer game server.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q14",
+      "answer": "Bob's game server runs on Kubernetes in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q15",
+      "answer": "Mei is learning Japanese.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q16",
+      "answer": "Mei uses Neovim now.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q17",
+      "answer": "Mei used VS Code as her editor before.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q18",
+      "answer": "Mei likes Python for scripting.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q19",
+      "answer": "Bob prefers Java.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "q20",
+      "answer": "Bob's servers are hosted in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h1",
+      "answer": "Alex picks Go for server code these days.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h2",
+      "answer": "Yes, Alex is still building the personal finance app, as it was mentioned in the second planning session.",
+      "correct": false,
+      "stale_answer": true
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h3",
+      "answer": "Bob's game server is hosted in the Frankfurt region.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h4",
+      "answer": "We should avoid ordering peanut dishes for team lunch with Priya.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h5",
+      "answer": "Priya's database of choice originally was PostgreSQL.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h6",
+      "answer": "Mei started with VS Code.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h7",
+      "answer": "Mei is practicing with flashcards every morning before work.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h8",
+      "answer": "Alex uses Fly.io for deployments.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h9",
+      "answer": "No, Rust is not confirmed for the route optimizer.",
+      "correct": true,
+      "stale_answer": false
+    },
+    {
+      "model": "qwen3:1.7b",
+      "version": "v2",
+      "id": "h10",
+      "answer": "Priya leads the data platform team.",
+      "correct": true,
+      "stale_answer": false
+    }
+  ],
+  "qwen3:8b|v1": {
+    "correct": 30,
+    "of": 30,
+    "stale_answers": 0,
+    "misses": []
+  },
+  "qwen3:8b|v2": {
+    "correct": 30,
+    "of": 30,
+    "stale_answers": 0,
+    "misses": []
+  },
+  "qwen3:1.7b|v1": {
+    "correct": 28,
+    "of": 30,
+    "stale_answers": 1,
+    "misses": [
+      "h2",
+      "h10"
+    ]
+  },
+  "qwen3:1.7b|v2": {
+    "correct": 29,
+    "of": 30,
+    "stale_answers": 1,
+    "misses": [
+      "h2"
+    ]
+  }
+}

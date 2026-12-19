@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: jk-memory-postgres
+    environment:
+      POSTGRES_DB: memorydb
+      POSTGRES_USER: memoryuser
+      POSTGRES_PASSWORD: memorypass
+    ports:
+      - "127.0.0.1:55432:5432"   # 5432 is taken by a PostgreSQL already on this Mac
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U memoryuser -d memorydb"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  neo4j:
+    image: neo4j:5
+    container_name: jk-memory-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/memorypass123
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    volumes:
+      - neo4jdata:/data
+
+volumes:
+  pgdata:
+  neo4jdata:

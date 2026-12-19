@@ -1,0 +1,182 @@
+$ python app.py teach --session day-1 --text In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 7596.91it/s]
+[memory] Episode saved: 1db85f91-8f26-4ab3-a3ab-c1afc31fd3e9
+[memory] Session: day-1
+[exit 0 · 7.5 s]
+
+$ python app.py fact --subject Alex --predicate prefers_backend_language --object Python
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12609.85it/s]
+[memory] Fact saved: (Alex) -[prefers_backend_language]-> (Python)
+[exit 0 · 5.6 s]
+
+$ python app.py fact --subject Alex --predicate building_project --object Personal Finance Application
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12743.00it/s]
+[memory] Fact saved: (Alex) -[building_project]-> (Personal Finance Application)
+[exit 0 · 4.7 s]
+
+cypher> MATCH (s:Entity)-[r:FACT]->(o:Entity) RETURN s.name, r.predicate, r.isCurrent, o.name;
+s.name, r.predicate, r.isCurrent, o.name
+"Alex", "prefers_backend_language", TRUE, "Python"
+"Alex", "building_project", TRUE, "Personal Finance Application"
+
+psql> SELECT session_id, content, created_at FROM episodes;
+ session_id |                                                                       content                                                                        |          created_at           
+------------+------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------
+ day-1      | In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application. | 2026-12-17 05:53:36.180353+00
+(1 row)
+
+
+psql> SELECT subject, predicate, object, is_current FROM facts ORDER BY created_at;
+ subject |        predicate         |            object            | is_current 
+---------+--------------------------+------------------------------+------------
+ Alex    | prefers_backend_language | Python                       | t
+ Alex    | building_project         | Personal Finance Application | t
+(2 rows)
+
+
+$ python app.py ask --question Which backend language does Alex prefer?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14399.96it/s]
+
+========== RETRIEVED MEMORY ==========
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Python
+- Alex --building_project--> Personal Finance Application
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.684
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+
+[END MEMORY CONTEXT]
+This is retrieved evidence, not a generated answer. Pass it to an LLM agent for grounded response generation.
+[exit 0 · 5.1 s]
+
+$ python app.py ask --question What project is Alex building?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15025.50it/s]
+
+========== RETRIEVED MEMORY ==========
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Python
+- Alex --building_project--> Personal Finance Application
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.331
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+
+[END MEMORY CONTEXT]
+This is retrieved evidence, not a generated answer. Pass it to an LLM agent for grounded response generation.
+[exit 0 · 4.9 s]
+
+$ python app.py teach --session day-2 --text In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10679.39it/s]
+[memory] Episode saved: cd3725e3-f3d2-41c0-a1f7-25266f85c257
+[memory] Session: day-2
+[exit 0 · 5.1 s]
+
+$ python app.py fact --subject Alex --predicate prefers_backend_language --object Go
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10442.92it/s]
+[memory] Fact saved: (Alex) -[prefers_backend_language]-> (Go)
+[memory] Previous fact marked historical: ba0c82da-1267-4d2d-a430-121523d8fdf6
+[exit 0 · 5.0 s]
+
+$ python app.py fact --subject Alex --predicate building_project --object Travel Planner
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12934.92it/s]
+[memory] Fact saved: (Alex) -[building_project]-> (Travel Planner)
+[memory] Previous fact marked historical: 503b310a-ef12-494a-8e8c-905f95eb511c
+[exit 0 · 5.2 s]
+
+$ python app.py history --subject Alex --predicate prefers_backend_language
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10703.73it/s]
+
+History: Alex / prefers_backend_language
+- HISTORICAL: Python | 2026-12-17 05:53:41.419788+00:00 | id=ba0c82da-1267-4d2d-a430-121523d8fdf6
+- CURRENT: Go | 2026-12-17 05:54:08.592286+00:00 | id=3560d25f-7cbb-4b71-a090-58213ea21a57
+[exit 0 · 4.8 s]
+
+$ python app.py ask --question What backend language does Alex prefer now?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13970.16it/s]
+
+========== RETRIEVED MEMORY ==========
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Go
+- Alex --building_project--> Travel Planner
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.646
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+- session=day-2 | similarity=0.403
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+
+[END MEMORY CONTEXT]
+This is retrieved evidence, not a generated answer. Pass it to an LLM agent for grounded response generation.
+[exit 0 · 5.1 s]
+
+$ python app.py ask --question What did Alex previously prefer for backend development?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12949.65it/s]
+
+========== RETRIEVED MEMORY ==========
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Go
+- Alex --building_project--> Travel Planner
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.577
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+- session=day-2 | similarity=0.515
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+
+[END MEMORY CONTEXT]
+This is retrieved evidence, not a generated answer. Pass it to an LLM agent for grounded response generation.
+[exit 0 · 5.0 s]
+
+$ python app.py ask --question What programming language does Alex use on the server side?
+[memory] Loading embedding model...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11701.97it/s]
+
+========== RETRIEVED MEMORY ==========
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Go
+- Alex --building_project--> Travel Planner
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.624
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+- session=day-2 | similarity=0.349
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+
+[END MEMORY CONTEXT]
+This is retrieved evidence, not a generated answer. Pass it to an LLM agent for grounded response generation.
+[exit 0 · 5.2 s]
+
+cypher> MATCH (s:Entity)-[r:FACT]->(o:Entity) RETURN s.name, r.predicate, r.isCurrent, o.name ORDER BY r.createdAt;
+s.name, r.predicate, r.isCurrent, o.name
+"Alex", "prefers_backend_language", FALSE, "Python"
+"Alex", "building_project", FALSE, "Personal Finance Application"
+"Alex", "prefers_backend_language", TRUE, "Go"
+"Alex", "building_project", TRUE, "Travel Planner"
+
+psql> SELECT subject, predicate, object, is_current, supersedes IS NOT NULL AS has_supersedes FROM facts ORDER BY created_at;
+ subject |        predicate         |            object            | is_current | has_supersedes 
+---------+--------------------------+------------------------------+------------+----------------
+ Alex    | prefers_backend_language | Python                       | f          | f
+ Alex    | building_project         | Personal Finance Application | f          | f
+ Alex    | prefers_backend_language | Go                           | t          | t
+ Alex    | building_project         | Travel Planner               | t          | t
+(4 rows)
+
+

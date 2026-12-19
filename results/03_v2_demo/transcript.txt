@@ -1,0 +1,271 @@
+### day 1
+$ python app.py --user alex teach --session day-1 --text In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[memory] Loading embedding model...
+[memory] Episode saved: 75593c53-07bb-4b19-a6b5-c54b8e97f0b2 (user=alex, session=day-1)
+[exit 0 · 10.0 s]
+
+$ python app.py --user alex fact --subject Alex --predicate prefers_backend_language --object Python --source 75593c53-07bb-4b19-a6b5-c54b8e97f0b2
+[memory] Loading embedding model...
+[memory] Fact saved: (Alex) -[prefers_backend_language]-> (Python)
+[memory] Graph synced: 1 event(s)
+[exit 0 · 8.7 s]
+
+$ python app.py --user alex fact --subject Alex --predicate building_project --object Personal Finance Application --source 75593c53-07bb-4b19-a6b5-c54b8e97f0b2
+[memory] Loading embedding model...
+[memory] Fact saved: (Alex) -[building_project]-> (Personal Finance Application)
+[memory] Graph synced: 1 event(s)
+[exit 0 · 10.3 s]
+
+### day 2
+$ python app.py --user alex teach --session day-2 --text In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+[memory] Loading embedding model...
+[memory] Episode saved: 24a78cd2-9df8-41c8-9a69-e4e630716a82 (user=alex, session=day-2)
+[exit 0 · 7.7 s]
+
+$ python app.py --user alex fact --subject Alex --predicate prefers_backend_language --object Go --source 24a78cd2-9df8-41c8-9a69-e4e630716a82
+[memory] Loading embedding model...
+[memory] Fact saved: (Alex) -[prefers_backend_language]-> (Go)
+[memory] Previous fact marked historical: caf75931-0440-4cf2-98da-27d176927528
+[memory] Graph synced: 1 event(s)
+[exit 0 · 7.4 s]
+
+$ python app.py --user alex fact --subject alex --predicate building project --object Travel Planner --source 24a78cd2-9df8-41c8-9a69-e4e630716a82
+[memory] Loading embedding model...
+[memory] Fact saved: (alex) -[building_project]-> (Travel Planner)
+[memory] Previous fact marked historical: 5d1ad651-0155-4165-90b2-6ae33c4efc40
+[memory] Graph synced: 1 event(s)
+[exit 0 · 11.5 s]
+
+$ python app.py --user alex ask --question What backend language does Alex prefer now?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current
+
+[GRAPH FACTS]
+- alex --prefers_backend_language--> Go   [CURRENT]
+  history: Python (historical)  ->  Go (current)
+
+[EPISODIC MEMORIES]
+- session=day-2 | similarity=0.403  [source of the fact above]
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+- session=day-1 | similarity=0.646  [OUTDATED: this answer changed later]
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[END MEMORY CONTEXT]
+[exit 0 · 14.2 s]
+
+$ python app.py --user alex ask --question What did Alex previously prefer for backend development?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] history
+
+[GRAPH FACTS]
+- alex --prefers_backend_language--> Python   [HISTORICAL]
+- alex --prefers_backend_language--> Go   [CURRENT]
+  history: Python (historical)  ->  Go (current)
+
+[EPISODIC MEMORIES]
+- session=day-1 | similarity=0.577  [source of the fact above]
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+- session=day-2 | similarity=0.515
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+[END MEMORY CONTEXT]
+[exit 0 · 9.0 s]
+
+$ python app.py --user alex history --subject Alex --predicate prefers_backend_language
+[memory] Loading embedding model...
+
+History: Alex / prefers_backend_language
+- HISTORICAL: Python | from 2026-12-17 06:17:14 to 2026-12-17 06:17:41 | source=day-1 | id=caf75931-0440-4cf2-98da-27d176927528
+- CURRENT: Go | from 2026-12-17 06:17:41 | source=day-2 | id=ec5688d9-1ba6-4bd1-8124-daa9c73c7d18
+[exit 0 · 7.5 s]
+
+$ python app.py --user alex why --subject Alex --predicate prefers_backend_language
+[memory] Loading embedding model...
+Belief : Alex --prefers_backend_language--> Go  [CURRENT]
+Learned: 2026-12-17 06:17:41
+Source : day-2
+Said   : In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+[exit 0 · 6.6 s]
+
+### Neo4j stops; a new fact arrives
+(docker stop jk-memory-neo4j)
+$ python app.py --user alex teach --session day-3 --text Alex mentioned that the Travel Planner frontend uses React and that Alex deploys services on Fly.io.
+[memory] Loading embedding model...
+[memory] Episode saved: 550be753-f24f-482f-8e3d-61d30c4ecdfb (user=alex, session=day-3)
+[exit 0 · 7.9 s]
+
+$ python app.py --user alex fact --subject Alex --predicate deploys_on --object Fly.io --source 550be753-f24f-482f-8e3d-61d30c4ecdfb
+[memory] Loading embedding model...
+[memory] Fact saved: (Alex) -[deploys_on]-> (Fly.io)
+[memory] Graph unavailable: 1 event(s) queued in the outbox
+[exit 0 · 8.2 s]
+
+psql> SELECT seq, kind, payload->>'object' AS object, attempts, last_error, applied_at FROM outbox ORDER BY seq;
+ seq |    kind     |            object            | attempts |     last_error     |          applied_at           
+-----+-------------+------------------------------+----------+--------------------+-------------------------------
+   1 | upsert_fact | Python                       |        1 |                    | 2026-12-17 06:17:16.77897+00
+   2 | upsert_fact | Personal Finance Application |        1 |                    | 2026-12-17 06:17:26.666199+00
+   3 | upsert_fact | Go                           |        1 |                    | 2026-12-17 06:17:42.368875+00
+   4 | upsert_fact | Travel Planner               |        1 |                    | 2026-12-17 06:17:53.181596+00
+   5 | upsert_fact | Fly.io                       |        1 | ServiceUnavailable | 
+(5 rows)
+
+
+$ python app.py --user alex ask --question Where does Alex deploy services?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current   (graph unavailable: episodes only)
+
+[GRAPH FACTS]
+No matching graph facts found.
+
+[EPISODIC MEMORIES]
+- session=day-3 | similarity=0.582
+  Alex mentioned that the Travel Planner frontend uses React and that Alex deploys services on Fly.io.
+- session=day-2 | similarity=0.356
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+- session=day-1 | similarity=0.298
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[END MEMORY CONTEXT]
+[exit 0 · 10.4 s]
+
+(docker start jk-memory-neo4j)
+$ python app.py --user alex sync
+[memory] Loading embedding model...
+[memory] Graph synced: 1 event(s)
+[memory] applied 1 event(s)
+[exit 0 · 8.5 s]
+
+$ python app.py --user alex ask --question Where does Alex deploy services?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current
+
+[GRAPH FACTS]
+- Alex --deploys_on--> Fly.io   [CURRENT]
+
+[EPISODIC MEMORIES]
+- session=day-3 | similarity=0.582  [source of the fact above]
+  Alex mentioned that the Travel Planner frontend uses React and that Alex deploys services on Fly.io.
+- session=day-2 | similarity=0.356
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+- session=day-1 | similarity=0.298
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[END MEMORY CONTEXT]
+[exit 0 · 8.7 s]
+
+### a maybe is not a fact
+$ python app.py --user alex teach --session day-4 --text Alex said they might try Rust for the Travel Planner's route optimizer, but nothing is decided yet.
+[memory] Loading embedding model...
+[memory] Episode saved: f641f459-d8aa-4375-8e1a-d7889414d986 (user=alex, session=day-4)
+[exit 0 · 7.6 s]
+
+$ python app.py --user alex fact --subject Alex --predicate prefers_backend_language --object Rust --source f641f459-d8aa-4375-8e1a-d7889414d986 --tentative
+[memory] Loading embedding model...
+[memory] Fact saved: (Alex) -[prefers_backend_language]-> (Rust)  [tentative]
+[memory] Graph synced: 1 event(s)
+[exit 0 · 7.1 s]
+
+$ python app.py --user alex ask --question Which backend language does Alex prefer?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Go   [CURRENT]
+  history: Python (historical)  ->  Go (current)  ->  Rust (tentative)
+
+[EPISODIC MEMORIES]
+- session=day-2 | similarity=0.410  [source of the fact above]
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+- session=day-3 | similarity=0.435
+  Alex mentioned that the Travel Planner frontend uses React and that Alex deploys services on Fly.io.
+- session=day-4 | similarity=0.291
+  Alex said they might try Rust for the Travel Planner's route optimizer, but nothing is decided yet.
+- session=day-1 | similarity=0.684  [OUTDATED: this answer changed later]
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[END MEMORY CONTEXT]
+[exit 0 · 6.3 s]
+
+### a second user
+$ python app.py --user bob teach --session bob-day-1 --text Bob prefers Java for backend services and is building a multiplayer game server.
+[memory] Loading embedding model...
+[memory] Episode saved: fe58d54c-1eb3-4474-b739-d62aada555d9 (user=bob, session=bob-day-1)
+[exit 0 · 6.3 s]
+
+$ python app.py --user bob fact --subject Bob --predicate prefers_backend_language --object Java
+[memory] Loading embedding model...
+[memory] Fact saved: (Bob) -[prefers_backend_language]-> (Java)
+[memory] Graph synced: 1 event(s)
+[exit 0 · 6.9 s]
+
+$ python app.py --user bob ask --question Which backend language do I prefer?
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current
+
+[GRAPH FACTS]
+- Bob --prefers_backend_language--> Java   [CURRENT]
+
+[EPISODIC MEMORIES]
+- session=bob-day-1 | similarity=0.377
+  Bob prefers Java for backend services and is building a multiplayer game server.
+[END MEMORY CONTEXT]
+[exit 0 · 9.7 s]
+
+cypher> MATCH (s:Entity)-[r:FACT]->(o:Entity) RETURN s.user_id AS user, s.name, r.predicate, r.status, o.name ORDER BY user, r.validFrom;
+user, s.name, r.predicate, r.status, o.name
+"alex", "Alex", "prefers_backend_language", "historical", "Python"
+"alex", "Alex", "building_project", "historical", "Personal Finance Application"
+"alex", "Alex", "prefers_backend_language", "current", "Go"
+"alex", "Alex", "building_project", "current", "Travel Planner"
+"alex", "Alex", "deploys_on", "current", "Fly.io"
+"alex", "Alex", "prefers_backend_language", "tentative", "Rust"
+"bob", "Bob", "prefers_backend_language", "current", "Java"
+
+### forget
+$ python app.py --user bob forget-user
+[memory] Loading embedding model...
+[memory] Graph synced: 1 event(s)
+[memory] Forgot user bob: 1 episodes, 1 facts, graph nodes removed
+[exit 0 · 7.0 s]
+
+psql> SELECT user_id, count(*) FROM episodes GROUP BY user_id;
+ user_id | count 
+---------+-------
+ alex    |     4
+(1 row)
+
+
+### answer with a local LLM
+$ python app.py --user alex ask --question What backend language does Alex prefer now? --answer
+[memory] Loading embedding model...
+
+========== RETRIEVED MEMORY ==========
+[MODE] current
+
+[GRAPH FACTS]
+- Alex --prefers_backend_language--> Go   [CURRENT]
+  history: Python (historical)  ->  Go (current)  ->  Rust (tentative)
+
+[EPISODIC MEMORIES]
+- session=day-2 | similarity=0.403  [source of the fact above]
+  In the second planning session, Alex said the personal finance application is complete. Alex has started a new project called Travel Planner and now prefers Go for backend development.
+- session=day-3 | similarity=0.429
+  Alex mentioned that the Travel Planner frontend uses React and that Alex deploys services on Fly.io.
+- session=day-4 | similarity=0.296
+  Alex said they might try Rust for the Travel Planner's route optimizer, but nothing is decided yet.
+- session=day-1 | similarity=0.646  [OUTDATED: this answer changed later]
+  In our first planning session, Alex said that Python is the preferred backend programming language. Alex is building a personal finance application.
+[END MEMORY CONTEXT]
+
+[ANSWER from local LLM]
+Alex prefers Go for backend development now.
+[exit 0 · 14.7 s]
+
